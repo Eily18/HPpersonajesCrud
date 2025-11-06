@@ -6,7 +6,7 @@ use App\Models\PersonajesModel;
 
 class PersonajesController extends Controller{
 
-public function index(){
+public function Listas(){
     
     $personaje= new PersonajesModel();
     $datos['personajes']= $personaje->orderBy('IDPersonaje','ASC')->findAll();
